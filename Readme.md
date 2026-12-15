@@ -103,7 +103,7 @@ uvicorn src.api.main:app --reload
 # Frontend
 
 The project includes a modern web frontend deployed on GitHub Pages:
-- **Live URL**: https://creditpredict.vanshdeshwal.dev
+- **Live URL**: https://creditpredict.deshwal.fyi
 - **Features**:
   - Drag & drop Excel file upload
   - Real-time data preview

@@ -1,7 +1,7 @@
 # GitHub Pages configuration for frontend deployment
 title: "CreditPredict AI - AI-Powered Credit Risk Assessment"
 description: "Advanced machine learning application for predicting credit risk in 4 levels (P1, P2, P3, P4). Upload Excel files and get instant risk assessments."
-url: "https://creditpredict.vanshdeshwal.dev"
+url: "https://creditpredict.deshwal.fyi"
 baseurl: ""
 
 # Exclude files from processing

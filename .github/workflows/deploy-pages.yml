@@ -69,7 +69,7 @@ jobs:
           if [ -f "_site/CNAME" ]; then
             echo "CNAME file found in frontend"
           else
-            echo "creditpredict.vanshdeshwal.dev" > _site/CNAME
+            echo "creditpredict.deshwal.fyi" > _site/CNAME
           fi
           
           # List files for debugging
